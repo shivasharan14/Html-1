@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+           
+        }
+
+        form {
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid #333;
+            text-align: center;
+        }
+
+        input {
+            width: 80%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        input[type="submit"] {
+            width: 80%;
+            cursor: pointer;
+        }
+
+        a {
+            color: blue;
+        }
+        .form-group{
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+<form>
+    <h1>Register</h1>
+
+    <p>Kindly fill in this form to register</p>
+    <div class="form-group">
+    <label><b>Username</b></label><br>
+    <input type="text" placeholder="Enter the Username" required>
+    </div>
+    <br>
+    <div class="form-group">
+    <label><b>Email</b></label><br>
+    <input type="email" placeholder="Enter Email" required>
+    </div>
+    <br>
+    <div class="form-group">
+    <label><b>Password</b></label><br>
+    <input type="password" placeholder="Enter Password" required>
+    </div>
+    <br>
+     <div class="form-group">
+    <label><b>Repeat Password</b></label><br>
+    <input type="password" placeholder="Enter Password" required>
+    </div>
+    <br>
+
+    <input type="submit" value="Register">
+
+    <p>Already have an account? <a href="#">Log in</a></p>
+</form>
+
+</body>
+</html>
